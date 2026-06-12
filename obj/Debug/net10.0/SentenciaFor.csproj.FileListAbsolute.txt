@@ -1,0 +1,15 @@
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\bin\Debug\net10.0\SentenciaFor.exe
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\bin\Debug\net10.0\SentenciaFor.deps.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\bin\Debug\net10.0\SentenciaFor.runtimeconfig.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\bin\Debug\net10.0\SentenciaFor.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\bin\Debug\net10.0\SentenciaFor.pdb
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.AssemblyInfoInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.AssemblyInfo.cs
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.csproj.CoreCompileInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.sourcelink.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\refint\SentenciaFor.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.pdb
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\SentenciaFor.genruntimeconfig.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaFor\obj\Debug\net10.0\ref\SentenciaFor.dll
